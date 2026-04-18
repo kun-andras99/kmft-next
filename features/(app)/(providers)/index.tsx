@@ -1,0 +1,8 @@
+import { ThemeProvider } from "@/features/(app)/(providers)/ThemeProvider";
+import React from "react";
+
+export default function Providers({children}: {children: React.ReactNode}) {
+  return (<ThemeProvider>
+    {children}
+  </ThemeProvider>);
+}

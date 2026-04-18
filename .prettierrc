@@ -1,0 +1,23 @@
+{
+    "arrowParens": "always",
+    "trailingComma": "es5",
+    "tabWidth": 4,
+    "semi": true,
+    "singleQuote": false,
+    "printWidth": 80,
+    "bracketSameLine": true,
+    "bracketSpacing": true,
+    "objectWrap": "preserve",
+    "overrides": [
+        {
+            "files": "*.scss",
+            "options": {
+                "singleQuote": false,
+                "tabWidth": 4,
+                "semi": true,
+                "bracketSameLine": true,
+                "bracketSpacing": true
+            }
+        }
+    ]
+}
