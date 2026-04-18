@@ -1,3 +1,3 @@
-export async function GET({params}: {params: }){
+export async function GET(){
 
 }
